@@ -1,0 +1,21 @@
+ID_Venda,Data,ID_Loja,Nome_Loja,Categoria_Produto,Quantidade,Preco_Unitario,Custo_Unitario,Faturamento
+101,2026-01-10,1,Loja Centro,Eletrônicos,2,1200.0,800.0,2400.0
+102,2026-01-11,2,Loja Shopping,Moda,5,89.9,40.0,449.5
+103,2026-01-12,3,Loja Norte,Eletrodomésticos,1,450.0,300.0,450.0
+104,2026-01-14,1,Loja Centro,Eletrônicos,1,1500.0,1000.0,1500.0
+105,2026-01-15,2,Loja Shopping,Moda,3,120.0,60.0,360.0
+106,2026-01-16,3,Loja Norte,Eletrodomésticos,1,890.0,600.0,890.0
+107,2026-01-18,1,Loja Centro,Acessórios,10,15.0,5.0,150.0
+108,2026-01-20,2,Loja Shopping,Moda,4,79.9,35.0,319.6
+109,2026-01-21,3,Loja Norte,Eletrônicos,1,2500.0,1700.0,2500.0
+110,2026-01-22,1,Loja Centro,Acessórios,8,25.0,10.0,200.0
+111,2026-01-23,2,Loja Shopping,Eletrodomésticos,1,600.0,400.0,600.0
+112,2026-01-25,3,Loja Norte,Eletrônicos,2,1300.0,900.0,2600.0
+113,2026-01-26,1,Loja Centro,Acessórios,12,19.9,7.0,238.79999999999998
+114,2026-01-27,2,Loja Shopping,Moda,6,110.0,50.0,660.0
+115,2026-01-28,3,Loja Norte,Eletrodomésticos,2,550.0,380.0,1100.0
+116,2026-01-29,1,Loja Centro,Eletrônicos,1,1800.0,1200.0,1800.0
+117,2026-01-30,2,Loja Shopping,Moda,3,95.0,45.0,285.0
+118,2026-01-30,3,Loja Norte,Acessórios,5,30.0,12.0,150.0
+119,2026-01-31,1,Loja Centro,Eletrônicos,2,1200.0,800.0,2400.0
+120,2026-01-31,2,Loja Shopping,Moda,4,85.0,40.0,340.0

@@ -1,0 +1,148 @@
+table base_vendas_escola
+	lineageTag: f8df7b4b-52da-4232-8cd6-110091e7c274
+
+	/// Código único da venda.
+	column ID_Venda
+		dataType: int64
+		formatString: 0
+		displayFolder: 1. Identificadores
+		lineageTag: 7a3eb823-91d1-4dd9-b0f8-06d5996e0958
+		summarizeBy: none
+		sourceColumn: ID_Venda
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Data da venda.
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		displayFolder: 2. Dimensões
+		lineageTag: 753e5af1-27a9-482e-9a0c-51951c17f7c0
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Código da loja.
+	column ID_Loja
+		dataType: int64
+		formatString: 0
+		displayFolder: 1. Identificadores
+		lineageTag: 99f99e10-decf-4014-a8d7-49f303de8773
+		summarizeBy: none
+		sourceColumn: ID_Loja
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nome da loja onde a venda ocorreu.
+	column Nome_Loja
+		dataType: string
+		displayFolder: 2. Dimensões
+		lineageTag: 51943429-a6b8-4549-8edb-fa705b0b7930
+		summarizeBy: none
+		sourceColumn: Nome_Loja
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Categoria do produto vendido.
+	column Categoria_Produto
+		dataType: string
+		displayFolder: 2. Dimensões
+		lineageTag: 93722aad-5ede-43cb-85d1-f0a60953eb0a
+		summarizeBy: none
+		sourceColumn: Categoria_Produto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Quantidade de itens vendidos.
+	column Quantidade
+		dataType: int64
+		formatString: #,0
+		displayFolder: 3. Valores Unitários
+		lineageTag: fa7c54fa-76ce-4c86-bb15-648c98032faa
+		summarizeBy: sum
+		sourceColumn: Quantidade
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Preço de venda por unidade.
+	column Preco_Unitario
+		dataType: decimal
+		formatString: R$ #,0.00
+		displayFolder: 3. Valores Unitários
+		lineageTag: cd08babc-bebd-45c9-b95a-1bf44eb3e5d5
+		summarizeBy: none
+		sourceColumn: Preco_Unitario
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Custo por unidade.
+	column Custo_Unitario
+		dataType: decimal
+		formatString: R$ #,0.00
+		displayFolder: 3. Valores Unitários
+		lineageTag: ab03ea90-ff1c-4b1e-b43d-dce9cd3e8c25
+		summarizeBy: none
+		sourceColumn: Custo_Unitario
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Faturamento original vindo do arquivo CSV.
+	column Faturamento
+		dataType: decimal
+		formatString: R$ #,0.00
+		displayFolder: 4. Totais
+		lineageTag: 713e9272-0421-44bd-9ff9-28b71651e7d0
+		summarizeBy: none
+		sourceColumn: Faturamento
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Faturamento da linha = Quantidade × Preco_Unitario (calculado no Power Query).
+	column Faturamento_Total
+		dataType: decimal
+		formatString: R$ #,0.00
+		displayFolder: 4. Totais
+		lineageTag: fafa336a-817a-46bb-b5c9-529583495106
+		summarizeBy: none
+		sourceColumn: Faturamento_Total
+
+	/// Custo da linha = Quantidade × Custo_Unitario (calculado no Power Query).
+	column Custo_Total
+		dataType: decimal
+		formatString: R$ #,0.00
+		displayFolder: 4. Totais
+		lineageTag: 8f79c84e-eca5-4c45-b4f6-d2226cdae5b8
+		summarizeBy: none
+		sourceColumn: Custo_Total
+
+	partition base_vendas_escola = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("D:\Murilo\Aulas_PowerBI\Projetos\Projeto_IA\base_vendas_escola.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    CabecalhosPromovidos = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    TiposAlterados = Table.TransformColumnTypes(
+				        CabecalhosPromovidos,
+				        {
+				            {"ID_Venda", Int64.Type},
+				            {"Data", type date},
+				            {"ID_Loja", Int64.Type},
+				            {"Nome_Loja", type text},
+				            {"Categoria_Produto", type text},
+				            {"Quantidade", Int64.Type},
+				            {"Preco_Unitario", Currency.Type},
+				            {"Custo_Unitario", Currency.Type},
+				            {"Faturamento", Currency.Type}
+				        },
+				        "en-US"
+				    ),
+				    Faturamento_Total = Table.AddColumn(TiposAlterados, "Faturamento_Total", each [Quantidade] * [Preco_Unitario], Currency.Type),
+				    Custo_Total = Table.AddColumn(Faturamento_Total, "Custo_Total", each [Quantidade] * [Custo_Unitario], Currency.Type)
+				in
+				    Custo_Total
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

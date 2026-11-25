@@ -1,0 +1,1358 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "base_vendas_escola": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "base vendas escola": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "base venda escola": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "base_vendas_escola": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.ID_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "ID_Venda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID venda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Venda": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "venda": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "base_vendas_escola.ID_loja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "ID_Loja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID loja": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Loja": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "loja": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.nome_loja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Nome_Loja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome loja": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nome_Loja": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "loja": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.categoria_produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Categoria_Produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoria produto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Categoria_Produto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Categoria:": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.quantidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Quantidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.preco_unitario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Preco_Unitario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "preco unitario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Preco_Unitario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.custo_unitario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Custo_Unitario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo unitario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Custo_Unitario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.faturamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Faturamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "faturamento": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.faturamento_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Faturamento_Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "faturamento total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Faturamento_Total": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "faturamento aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "faturamento overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "base_vendas_escola.custo_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "base_vendas_escola",
+			          "ConceptualProperty": "Custo_Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Custo_Total": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "custo aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "custo overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.coluna_auxiliar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Coluna_Auxiliar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "coluna auxiliar": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Coluna_Auxiliar": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.faturamento_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Faturamento Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "faturamento total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "faturamento aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "faturamento overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.custo_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Custo Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "custo aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "custo overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.margem_de_lucro_bruta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Margem de Lucro Bruta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem de lucro bruta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.margem_de_lucro_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Margem de Lucro %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem de lucro %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "margem de lucro percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "margem de lucro pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Margem %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.quantidade_vendida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Quantidade Vendida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantidade vendida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "base_vendas_escola_has_custo_total": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.custo_total": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.custo_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.custo_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_custo_totals"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "base_vendas_escola.custo_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "custo_total_indicates_how_expensive_base_vendas_escolas_are"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_faturamento_total": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.faturamento_total": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.faturamento_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.faturamento_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_faturamento_totals"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "base_vendas_escola.faturamento_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "faturamento_total_indicates_how_expensive_base_vendas_escolas_are"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_faturamento": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.faturamento": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.faturamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.faturamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_faturamentos"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "base_vendas_escola.faturamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "faturamento_indicates_how_expensive_base_vendas_escolas_are"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_custo_unitario": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.custo_unitario": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.custo_unitario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.custo_unitario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_custo_unitarios"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "base_vendas_escola.custo_unitario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "custo_unitario_indicates_how_expensive_base_vendas_escolas_are"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_preco_unitario": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.preco_unitario": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.preco_unitario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.preco_unitario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_preco_unitarios"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "base_vendas_escola.preco_unitario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "preco_unitario_indicates_how_expensive_base_vendas_escolas_are"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_quantidade": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.quantidade": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.quantidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.quantidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_quantidades"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_categoria_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.categoria_produto": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.categoria_produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.categoria_produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_categoria_produtos"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_nome_loja": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.nome_loja": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.nome_loja"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.nome_loja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_nome_loja"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_ID_loja": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.ID_loja": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.ID_loja"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.ID_loja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_ID_loja"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_data": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.data": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_data"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_ID_venda": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "base_vendas_escola.ID_venda": {
+			          "Target": {
+			            "Entity": "base_vendas_escola.ID_venda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "base_vendas_escola.ID_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_ID_venda"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_entity__medida_faturamento_total": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "entity__medida.faturamento_total": {
+			          "Target": {
+			            "Entity": "entity__medida.faturamento_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.faturamento_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_faturamento_total"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_entity__medida_custo_total": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "entity__medida.custo_total": {
+			          "Target": {
+			            "Entity": "entity__medida.custo_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.custo_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_custo_total"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_entity__medida_margem_de_lucro_bruta": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "entity__medida.margem_de_lucro_bruta": {
+			          "Target": {
+			            "Entity": "entity__medida.margem_de_lucro_bruta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.margem_de_lucro_bruta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_margem_de_lucro_bruta"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_entity__medida_margem_de_lucro_": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "entity__medida.margem_de_lucro_": {
+			          "Target": {
+			            "Entity": "entity__medida.margem_de_lucro_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.margem_de_lucro_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_margem_de_lucro_"
+			        }
+			      ]
+			    },
+			    "base_vendas_escola_has_entity__medida_quantidade_vendida": {
+			      "Binding": {
+			        "ConceptualEntity": "base_vendas_escola"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "base_vendas_escola": {
+			          "Target": {
+			            "Entity": "base_vendas_escola"
+			          }
+			        },
+			        "entity__medida.quantidade_vendida": {
+			          "Target": {
+			            "Entity": "entity__medida.quantidade_vendida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "base_vendas_escola"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.quantidade_vendida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "base_vendas_escolas_have_quantidade_vendida"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

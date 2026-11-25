@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AnalisePBI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8bc3aab9-1ecc-4005-8eed-76ca70aa9a9c"
+  }
+}

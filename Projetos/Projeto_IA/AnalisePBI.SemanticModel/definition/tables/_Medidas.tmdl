@@ -1,0 +1,66 @@
+/// Tabela organizadora das medidas DAX do relatório. Não contém dados.
+table _Medidas
+	lineageTag: e525058a-6500-467b-b228-ff3f37df4ee3
+
+	/// Soma do faturamento (Quantidade × Preço Unitário) de todas as linhas no contexto de filtro atual.
+	measure 'Faturamento Total' =
+			SUM ( base_vendas_escola[Faturamento_Total] )
+			// Faturamento Total
+			// Soma o faturamento calculado linha a linha (Quantidade x Preco_Unitario) e respeita os filtros aplicados no relatório (loja, categoria, data...).
+		formatString: R$ #,0.00
+		displayFolder: 1. Financeiro
+		lineageTag: 9be8e1ce-fe87-4a7f-ac7b-310db1272d89
+
+	/// Soma do custo (Quantidade × Custo Unitário) de todas as linhas no contexto de filtro atual.
+	measure 'Custo Total' =
+			SUM ( base_vendas_escola[Custo_Total] )
+			// Custo Total
+			// Soma o custo calculado linha a linha (Quantidade x Custo_Unitario) e respeita os filtros aplicados no relatório.
+		formatString: R$ #,0.00
+		displayFolder: 1. Financeiro
+		lineageTag: 7ab54fc4-3043-4cea-8d98-6f3bf9db56b8
+
+	/// Lucro bruto em reais: Faturamento Total menos Custo Total.
+	measure 'Margem de Lucro Bruta' =
+			[Faturamento Total] - [Custo Total]
+			// Margem de Lucro Bruta (em valor)
+			// Lucro bruto = Faturamento Total - Custo Total.
+			// Reaproveita as medidas base para manter uma única fonte de cálculo.
+		formatString: R$ #,0.00
+		displayFolder: 2. Rentabilidade
+		lineageTag: 0016581f-bee6-4109-9f6b-6ae1f3706746
+
+	/// Percentual de lucro bruto sobre o faturamento (Margem de Lucro Bruta ÷ Faturamento Total).
+	measure 'Margem de Lucro %' =
+			DIVIDE ( [Margem de Lucro Bruta], [Faturamento Total] )
+			// Margem de Lucro (%)
+			// Lucro bruto dividido pelo faturamento.
+			// DIVIDE evita erro de divisão por zero: retorna BLANK() se o faturamento for 0.
+		formatString: 0.0%
+		displayFolder: 2. Rentabilidade
+		lineageTag: 44bef6a8-3ef2-437a-8a4c-95ca0dd3b6a8
+
+	/// Total de itens vendidos no contexto de filtro atual.
+	measure 'Quantidade Vendida' =
+			// Quantidade Vendida
+			// Soma das unidades vendidas e respeita os filtros do relatório (loja, categoria, data...).
+			SUM ( base_vendas_escola[Quantidade] )
+		formatString: #,0
+		displayFolder: 3. Volume
+		lineageTag: 207d0c5b-1137-4b1e-a517-57a7c08ff797
+
+	column Coluna_Auxiliar
+		dataType: string
+		isHidden
+		lineageTag: c0056270-6d50-453c-8801-e38596290a8b
+		summarizeBy: none
+		sourceColumn: Coluna_Auxiliar
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Coluna_Auxiliar = text], {})
+				in
+				    Fonte
+
