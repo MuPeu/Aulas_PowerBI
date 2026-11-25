@@ -3,51 +3,101 @@ table _Medidas
 	lineageTag: e525058a-6500-467b-b228-ff3f37df4ee3
 
 	/// Soma do faturamento (Quantidade × Preço Unitário) de todas as linhas no contexto de filtro atual.
-	measure 'Faturamento Total' =
-			SUM ( base_vendas_escola[Faturamento_Total] )
-			// Faturamento Total
-			// Soma o faturamento calculado linha a linha (Quantidade x Preco_Unitario) e respeita os filtros aplicados no relatório (loja, categoria, data...).
-		formatString: R$ #,0.00
+	measure 'Faturamento Total' = SUM ( base_vendas_escola[Faturamento_Total] )
+		formatString: "R$ "#,0.00;-"R$ "#,0.00;"R$ "#,0.00
 		displayFolder: 1. Financeiro
 		lineageTag: 9be8e1ce-fe87-4a7f-ac7b-310db1272d89
 
 	/// Soma do custo (Quantidade × Custo Unitário) de todas as linhas no contexto de filtro atual.
-	measure 'Custo Total' =
-			SUM ( base_vendas_escola[Custo_Total] )
-			// Custo Total
-			// Soma o custo calculado linha a linha (Quantidade x Custo_Unitario) e respeita os filtros aplicados no relatório.
-		formatString: R$ #,0.00
+	measure 'Custo Total' = SUM ( base_vendas_escola[Custo_Total] )
+		formatString: "R$ "#,0.00;-"R$ "#,0.00;"R$ "#,0.00
 		displayFolder: 1. Financeiro
 		lineageTag: 7ab54fc4-3043-4cea-8d98-6f3bf9db56b8
 
 	/// Lucro bruto em reais: Faturamento Total menos Custo Total.
-	measure 'Margem de Lucro Bruta' =
-			[Faturamento Total] - [Custo Total]
-			// Margem de Lucro Bruta (em valor)
-			// Lucro bruto = Faturamento Total - Custo Total.
-			// Reaproveita as medidas base para manter uma única fonte de cálculo.
-		formatString: R$ #,0.00
+	measure 'Margem de Lucro Bruta' = [Faturamento Total] - [Custo Total]
+		formatString: "R$ "#,0.00;-"R$ "#,0.00;"R$ "#,0.00
 		displayFolder: 2. Rentabilidade
 		lineageTag: 0016581f-bee6-4109-9f6b-6ae1f3706746
 
 	/// Percentual de lucro bruto sobre o faturamento (Margem de Lucro Bruta ÷ Faturamento Total).
-	measure 'Margem de Lucro %' =
-			DIVIDE ( [Margem de Lucro Bruta], [Faturamento Total] )
-			// Margem de Lucro (%)
-			// Lucro bruto dividido pelo faturamento.
-			// DIVIDE evita erro de divisão por zero: retorna BLANK() se o faturamento for 0.
+	measure 'Margem de Lucro %' = DIVIDE ( [Margem de Lucro Bruta], [Faturamento Total] )
 		formatString: 0.0%
 		displayFolder: 2. Rentabilidade
 		lineageTag: 44bef6a8-3ef2-437a-8a4c-95ca0dd3b6a8
 
 	/// Total de itens vendidos no contexto de filtro atual.
-	measure 'Quantidade Vendida' =
-			// Quantidade Vendida
-			// Soma das unidades vendidas e respeita os filtros do relatório (loja, categoria, data...).
-			SUM ( base_vendas_escola[Quantidade] )
+	measure 'Quantidade Vendida' = SUM ( base_vendas_escola[Quantidade] )
 		formatString: #,0
 		displayFolder: 3. Volume
 		lineageTag: 207d0c5b-1137-4b1e-a517-57a7c08ff797
+
+	/// Valor médio por venda (Faturamento Total ÷ número distinto de vendas).
+	measure 'Ticket Médio' =
+			DIVIDE (
+				[Faturamento Total],
+				DISTINCTCOUNT ( base_vendas_escola[ID_Venda] )
+			)
+		formatString: "R$ "#,0.00;-"R$ "#,0.00;"R$ "#,0.00
+		displayFolder: 1. Financeiro
+		lineageTag: 4a7e1c20-8b1d-4d62-9f41-0a3c5d91b812
+
+	/// Cor condicional da Margem % para a tabela: verde >= 40%, âmbar >= 34%, vermelho < 34%.
+	measure 'Cor Margem %' =
+			VAR m = [Margem de Lucro %]
+			RETURN
+				IF (
+					NOT HASONEVALUE ( base_vendas_escola[Nome_Loja] ),
+					"#0F172A",
+					SWITCH (
+						TRUE (),
+						ISBLANK ( m ), BLANK (),
+						m >= 0.40, "#15803D",
+						m >= 0.34, "#B45309",
+						"#B91C1C"
+					)
+				)
+		displayFolder: 4. Formatação e UI
+		lineageTag: 9f41c8b2-61a0-4e3f-8b12-71c5a4d20e31
+
+	/// Texto formatado com ícone direcional (▲ / ▬ / ▼) para a coluna Margem % da tabela.
+	measure 'Margem % Indicador' =
+			VAR m = [Margem de Lucro %]
+			VAR icone =
+				SWITCH (
+					TRUE (),
+					m >= 0.40, "▲ ",
+					m >= 0.34, "▬ ",
+					"▼ "
+				)
+			RETURN
+				IF (
+					ISBLANK ( m ),
+					BLANK (),
+					IF ( HASONEVALUE ( base_vendas_escola[Nome_Loja] ), icone, "" )
+						& FORMAT ( m, "0.0%" )
+				)
+		displayFolder: 4. Formatação e UI
+		lineageTag: c2e839a4-19f4-4c55-9a21-88d7f3e11b04
+
+	/// Rótulo dinâmico do período filtrado para o badge do cabeçalho (ex.: Jan 2026).
+	measure 'Período Ativo' =
+			VAR dMin = MIN ( base_vendas_escola[Data] )
+			VAR dMax = MAX ( base_vendas_escola[Data] )
+			VAR mesIni = UPPER ( LEFT ( FORMAT ( dMin, "mmm", "pt-BR" ), 1 ) ) & MID ( FORMAT ( dMin, "mmm", "pt-BR" ), 2, 2 )
+			VAR mesFim = UPPER ( LEFT ( FORMAT ( dMax, "mmm", "pt-BR" ), 1 ) ) & MID ( FORMAT ( dMax, "mmm", "pt-BR" ), 2, 2 )
+			RETURN
+				IF (
+					ISBLANK ( dMin ),
+					"Sem dados",
+					IF (
+						YEAR ( dMin ) = YEAR ( dMax ) && MONTH ( dMin ) = MONTH ( dMax ),
+						mesIni & " " & YEAR ( dMin ),
+						mesIni & "/" & YEAR ( dMin ) & " – " & mesFim & "/" & YEAR ( dMax )
+					)
+				)
+		displayFolder: 4. Formatação e UI
+		lineageTag: 7d52f190-33b8-4a12-b044-62e91f84c772
 
 	column Coluna_Auxiliar
 		dataType: string

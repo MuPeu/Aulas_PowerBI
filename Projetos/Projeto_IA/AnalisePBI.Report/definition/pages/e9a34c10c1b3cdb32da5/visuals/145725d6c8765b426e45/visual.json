@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "145725d6c8765b426e45",
   "position": {
-    "x": 22.857142857142858,
-    "y": 752.85714285714289,
-    "z": 2003,
-    "height": 317.14285714285717,
-    "width": 1874.2857142857144,
-    "tabOrder": 2003
+    "x": 37,
+    "y": 502,
+    "z": 3000,
+    "height": 184,
+    "width": 1200,
+    "tabOrder": 3000
   },
   "visual": {
-    "visualType": "multiRowCard",
+    "visualType": "tableEx",
     "query": {
       "queryState": {
         "Values": {
@@ -27,45 +27,8 @@
                 }
               },
               "queryRef": "base_vendas_escola.Nome_Loja",
-              "nativeQueryRef": "Nome_Loja"
-            },
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "base_vendas_escola"
-                        }
-                      },
-                      "Property": "Faturamento"
-                    }
-                  },
-                  "Function": 0
-                }
-              },
-              "queryRef": "base_vendas_escola.Faturamento",
-              "nativeQueryRef": "Soma de Faturamento"
-            },
-            {
-              "field": {
-                "Aggregation": {
-                  "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "base_vendas_escola"
-                        }
-                      },
-                      "Property": "Quantidade"
-                    }
-                  },
-                  "Function": 0
-                }
-              },
-              "queryRef": "Sum(base_vendas_escola.Quantidade)",
-              "nativeQueryRef": "Soma de Quantidade"
+              "nativeQueryRef": "Loja",
+              "displayName": "Loja"
             },
             {
               "field": {
@@ -75,10 +38,70 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Margem de Lucro %"
+                  "Property": "Faturamento Total"
                 }
               },
-              "queryRef": "_Medidas.Margem de Lucro %",
+              "queryRef": "_Medidas.Faturamento Total",
+              "nativeQueryRef": "Faturamento",
+              "displayName": "Faturamento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Margem de Lucro Bruta"
+                }
+              },
+              "queryRef": "_Medidas.Margem de Lucro Bruta",
+              "nativeQueryRef": "Lucro Bruto",
+              "displayName": "Lucro Bruto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Quantidade Vendida"
+                }
+              },
+              "queryRef": "_Medidas.Quantidade Vendida",
+              "nativeQueryRef": "Quantidade",
+              "displayName": "Quantidade"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ticket Médio"
+                }
+              },
+              "queryRef": "_Medidas.Ticket Médio",
+              "nativeQueryRef": "Ticket Médio",
+              "displayName": "Ticket Médio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Margem % Indicador"
+                }
+              },
+              "queryRef": "_Medidas.Margem % Indicador",
               "nativeQueryRef": "Margem %",
               "displayName": "Margem %"
             }
@@ -89,23 +112,176 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "base_vendas_escola"
+                    "Entity": "_Medidas"
                   }
                 },
-                "Property": "Nome_Loja"
+                "Property": "Margem de Lucro Bruta"
               }
             },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
-      "categoryLabels": [
+      "values": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Medidas"
+                        }
+                      },
+                      "Property": "Cor Margem %"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Margem % Indicador"
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Margem % Indicador"
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "label": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "282.436257678898D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Margem % Indicador"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "187.79685534674087D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Ticket Médio"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "183.22603625271108D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Faturamento Total"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "184.6910746875884D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Margem de Lucro Bruta"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "165.20422844814823D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Quantidade Vendida"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "156.44577837621728D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "base_vendas_escola.Nome_Loja"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
         {
           "properties": {
             "show": {
@@ -114,26 +290,18 @@
                   "Value": "true"
                 }
               }
-            }
-          }
-        }
-      ],
-      "card": [
-        {
-          "properties": {
-            "barShow": {
+            },
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "'Detalhe por loja'"
                 }
               }
             }
           }
         }
-      ]
-    },
-    "visualContainerObjects": {
-      "divider": [
+      ],
+      "subTitle": [
         {
           "properties": {
             "show": {
@@ -146,46 +314,26 @@
           }
         }
       ],
-      "subTitle": [
+      "background": [
         {
           "properties": {
-            "heading": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'Heading4'"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "''"
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ],
-      "title": [
+      "border": [
         {
           "properties": {
-            "text": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'Detalhe por Loja'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "bottom": {
-              "expr": {
-                "Literal": {
-                  "Value": "5D"
+                  "Value": "false"
                 }
               }
             }
