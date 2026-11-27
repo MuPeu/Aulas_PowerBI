@@ -1,0 +1,47 @@
+relationship AutoDetected_26f85708-cc6f-43d5-8f36-3a5171c16a0b
+	fromColumn: f_Vendas.'ID Produto'
+	toColumn: d_Produto.'ID Produto'
+
+relationship AutoDetected_12a07673-57e1-4b00-b53a-827ffd153b6a
+	fromColumn: d_Produto.'ID Fabricante'
+	toColumn: d_Fabricante.'ID Fabricante'
+
+relationship 833a52f1-f5df-42a1-af43-bf566f3afe8e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: f_Metas.Data
+	toColumn: LocalDateTable_52da5ab4-8155-4ea8-954f-6d521a0a1b86.Date
+
+relationship AutoDetected_d5b62c25-63f1-4281-86d7-4fee095b285e
+	fromColumn: f_Vendas.País
+	toColumn: d_País.País
+
+relationship AutoDetected_f0b8e925-c5a6-43f0-8582-6e7506cb69e8
+	isActive: false
+	fromColumn: d_Geo.País
+	toColumn: d_País.País
+
+relationship AutoDetected_f8bfd30b-8e24-4d28-8186-30c66052dfdc
+	fromColumn: f_Metas.País
+	toColumn: d_País.País
+
+relationship AutoDetected_570d7604-0fc6-40c2-ac9d-247ec7bcb467
+	fromColumn: f_Vendas.Chave_ZIP
+	toColumn: d_Geo.Chave_ZIP
+
+relationship AutoDetected_780d37c6-d65f-413e-921e-125ab6f25718
+	fromColumn: f_Metas.Ano
+	toColumn: d_Ano.Ano
+
+relationship 274064fe-1dfc-41ac-bfda-cb7c78ded8ab
+	joinOnDateBehavior: datePartOnly
+	fromColumn: d_Calendário.Data
+	toColumn: LocalDateTable_dacf3c87-a6a2-4bf6-949f-d875f0e109a3.Date
+
+relationship AutoDetected_eb300167-b230-43ca-8ab0-d7411a69ea3a
+	fromColumn: d_Calendário.Ano
+	toColumn: d_Ano.Ano
+
+relationship f7d85400-e6dc-7a59-ae94-e3bf4e14ef08
+	fromColumn: f_Vendas.Data
+	toColumn: d_Calendário.Data
+

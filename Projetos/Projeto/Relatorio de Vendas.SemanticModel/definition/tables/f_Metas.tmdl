@@ -1,0 +1,63 @@
+table f_Metas
+	lineageTag: 09b52db8-4850-49aa-815e-31e0d432b16f
+
+	column País
+		dataType: string
+		lineageTag: 6562f669-3ca1-41fa-a710-f91ae3ef3e04
+		summarizeBy: none
+		sourceColumn: País
+
+		annotation SummarizationSetBy = Automatic
+
+	column Meta
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: db332f2a-8e55-43d9-b7dd-426bed9cfaa1
+		summarizeBy: sum
+		sourceColumn: Meta
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 72854dec-cb00-4fae-a7e8-8e37d6c40e63
+		summarizeBy: none
+		sourceColumn: Ano
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: febcb5ef-8aa4-4181-a91d-9af0356ee164
+		summarizeBy: none
+		sourceColumn: Data
+
+		variation Variação
+			isDefault
+			relationship: 833a52f1-f5df-42a1-af43-bf566f3afe8e
+			defaultHierarchy: LocalDateTable_52da5ab4-8155-4ea8-954f-6d521a0a1b86.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition f_Metas = m
+		mode: import
+		queryGroup: Fato
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("ZZGxDsIgEIbfhZmBA47CaBxMTHQxTk0Hoo1potVUTfTthZbg0Y7lu/v5P1rXbPV+vgZ/7TzjDIVUprKOWxW+pADHGl6zte/9OXJAI5RBbpDiTTvcfP8NRw6Nsmg4Ssq3/uH7cKBkwM4iryzFu/bTne4xPd5u3Tx+313aYawHMA7M84+HVeyOCUqgkOrpPDJOSFHaxXoLSuScwShf4OwGaVkjxcQNRnsuC07cZJJXRf7kpqf/kl8mwcLNpf20DqVbKB7aYb4eZnL57ZWhA1lPTAFca4qzXoi2ahH/t3NRfsGTnF3C5gc=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Country = _t, Meta = _t, Ano = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Country", type text}, {"Meta", Currency.Type}, {"Ano", Int64.Type}}),
+				    #"Data Inserida" = Table.AddColumn(#"Tipo Alterado", "Data", each Date.From(Text.From([Ano], "pt-BR")), type date),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Data Inserida",{{"Country", "País"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

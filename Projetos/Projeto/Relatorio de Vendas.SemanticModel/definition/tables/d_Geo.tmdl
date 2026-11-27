@@ -1,0 +1,80 @@
+table d_Geo
+	lineageTag: c5286e8b-3338-4d63-b353-9897db936036
+
+	column Chave_ZIP
+		dataType: string
+		lineageTag: fbc61f78-99dc-4307-8c59-cf25da554752
+		summarizeBy: none
+		sourceColumn: Chave_ZIP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Zip
+		dataType: string
+		lineageTag: 8a108610-7990-45ed-be7c-7234f439de04
+		summarizeBy: none
+		sourceColumn: Zip
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cidade
+		dataType: string
+		lineageTag: 55bc707f-5c37-4bff-b61b-c5e14dd1a66f
+		summarizeBy: none
+		sourceColumn: Cidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado
+		dataType: string
+		lineageTag: 399612b4-1b06-4751-a56e-99be7f07d07d
+		summarizeBy: none
+		sourceColumn: Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Região
+		dataType: string
+		lineageTag: 45620ddd-936e-4c29-9689-80908c5804bd
+		summarizeBy: none
+		sourceColumn: Região
+
+		annotation SummarizationSetBy = Automatic
+
+	column Distrito
+		dataType: string
+		lineageTag: f87c3aa2-6fb4-4d64-81d4-e84bcfde6112
+		summarizeBy: none
+		sourceColumn: Distrito
+
+		annotation SummarizationSetBy = Automatic
+
+	column País
+		dataType: string
+		lineageTag: 15a08038-0892-440e-a979-cdc17f536b7d
+		summarizeBy: none
+		sourceColumn: País
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_Geo = m
+		mode: import
+		queryGroup: Dimensão
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\USSales\bi_dimensions.xlsx"), null, true),
+				    geo_Sheet = Fonte{[Item="geo",Kind="Sheet"]}[Data],
+				    #"Linhas Superiores Removidas" = Table.Skip(geo_Sheet,3),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(#"Linhas Superiores Removidas", [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"Zip", type text}, {"City", type text}, {"State", type text}, {"Region", type text}, {"District", type text}, {"Country", type text}}),
+				    #"Personalização Adicionada" = Table.AddColumn(#"Tipo Alterado", "Chave_ZIP", each [Zip]&[Country]),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Personalização Adicionada",{{"Chave_ZIP", type text}}),
+				    #"Colunas Reordenadas" = Table.ReorderColumns(#"Tipo Alterado1",{"Chave_ZIP", "Zip", "City", "State", "Region", "District", "Country"}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Colunas Reordenadas",{{"City", "Cidade"}, {"State", "Estado"}, {"Region", "Região"}, {"District", "Distrito"}, {"Country", "País"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

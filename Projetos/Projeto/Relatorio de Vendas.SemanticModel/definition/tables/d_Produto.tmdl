@@ -1,0 +1,86 @@
+table d_Produto
+	lineageTag: 1a8112e3-0954-4218-9d12-3b93c75d7743
+
+	column 'ID Produto'
+		dataType: string
+		lineageTag: e22c13b2-ce98-4535-80f2-12f6f9bfa6fa
+		summarizeBy: none
+		sourceColumn: ID Produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Categoria
+		dataType: string
+		lineageTag: 1541cd57-b9f8-4b2c-8f0a-0d0fdd7a3188
+		summarizeBy: none
+		sourceColumn: Categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ID Fabricante'
+		dataType: string
+		lineageTag: 5d51d76e-9650-43e0-b3c7-8cc03560118a
+		summarizeBy: none
+		sourceColumn: ID Fabricante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Preço
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 4e543107-e267-4abd-8008-80162ec7af0d
+		summarizeBy: sum
+		sourceColumn: Preço
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column Custo
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 015a1c14-0024-4bd7-8bc0-dea2723aeb64
+		summarizeBy: sum
+		sourceColumn: Custo
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column Produto
+		dataType: string
+		lineageTag: 45f543ff-98b6-4a1a-b991-1be94656596e
+		summarizeBy: none
+		sourceColumn: Produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segmento
+		dataType: string
+		lineageTag: ed8c5651-0df6-4dac-aeea-f258911e704f
+		summarizeBy: none
+		sourceColumn: Segmento
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_Produto = m
+		mode: import
+		queryGroup: Dimensão
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\USSales\bi_dimensions.xlsx"), null, true),
+				    Product_Table_Table = Fonte{[Item="Product_Table",Kind="Table"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Product_Table_Table,{{"ProductID", type text}}),
+				    #"Dividir Coluna por Delimitador" = Table.SplitColumn(#"Tipo Alterado", "Product", Splitter.SplitTextByDelimiter("|", QuoteStyle.Csv), {"Product.1", "Product.2"}),
+				    #"Preenchido Abaixo" = Table.FillDown(#"Dividir Coluna por Delimitador",{"Category"}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Preenchido Abaixo","USD ","",Replacer.ReplaceText,{"Price", "Cost"}),
+				    #"Tipo Alterado com Localidade" = Table.TransformColumnTypes(#"Valor Substituído", {{"Price", Currency.Type}, {"Cost", Currency.Type}}, "en-US"),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Tipo Alterado com Localidade",{{"ManufacturerID", type text}, {"Category", type text}}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Tipo Alterado1",{{"ProductID", "ID Produto"}, {"Product.1", "Produto"}, {"Product.2", "Segmento"}, {"Category", "Categoria"}, {"ManufacturerID", "ID Fabricante"}, {"Price", "Preço"}, {"Cost", "Custo"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

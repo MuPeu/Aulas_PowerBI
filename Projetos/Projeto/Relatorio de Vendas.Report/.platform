@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Relatorio de Vendas"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "83ef7154-5baa-4fa4-9a81-ef7ff76d0add"
+  }
+}

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Segoe UI, Inter, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity=".43"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0F1C"/><stop offset="1" stop-color="#0E1730"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0.220"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#818CF8" stop-opacity="0.286"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.088"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+<linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<circle cx="260" cy="-40" r="620" fill="url(#g1)"/>
+<circle cx="1720" cy="1060" r="760" fill="url(#g2)"/>
+<circle cx="1000" cy="300" r="420" fill="url(#g3)"/>
+<rect x="0" y="0" width="1920" height="5" fill="url(#top)"/>
+<rect x="32.00" y="26.00" width="48.00" height="48.00" rx="12" fill="#173C49" stroke="#207877" stroke-width="1"/>
+<rect x="44.00" y="50.00" width="8.00" height="12.00" rx="2" fill="#2DD4BF"/>
+<rect x="53.00" y="42.00" width="8.00" height="20.00" rx="2" fill="#2DD4BF"/>
+<rect x="62.00" y="34.00" width="8.00" height="28.00" rx="2" fill="#2DD4BF"/>
+<text x="100.00" y="52.00" font-size="30.0" font-weight="700" fill="#F1F5FB" text-anchor="start">Relatório de Vendas</text>
+<text x="101.00" y="76.00" font-size="14.0" font-weight="400" fill="#8FA3BF" text-anchor="start">Visão geral do desempenho comercial</text>
+<rect x="1388.00" y="24.00" width="500.00" height="56.00" rx="28" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<text x="1416.00" y="58.00" font-size="12.0" font-weight="700" fill="#2DD4BF" text-anchor="start">ANO</text>
+<rect x="1454.00" y="38.00" width="1.00" height="28.00" rx="0" fill="#22304D"/>
+<rect x="382.00" y="120.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="382.00" y="154.00" width="4.00" height="60.00" rx="2" fill="#38BDF8"/>
+<rect x="402.00" y="158.00" width="52.00" height="52.00" rx="14" fill="#18354F"/>
+<text x="428.00" y="188.95" font-size="13.8" font-weight="700" fill="#38BDF8" text-anchor="middle">R$</text>
+<rect x="687.20" y="120.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="687.20" y="154.00" width="4.00" height="60.00" rx="2" fill="#FB7185"/>
+<rect x="707.20" y="158.00" width="52.00" height="52.00" rx="14" fill="#37293D"/>
+<polyline points="721.95,176.50 729.45,184.00 734.45,179.00 744.45,191.50" fill="none" stroke="#FB7185" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="744.45,182.75 744.45,191.50 735.70,191.50" fill="none" stroke="#FB7185" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="992.40" y="120.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="992.40" y="154.00" width="4.00" height="60.00" rx="2" fill="#34D399"/>
+<rect x="1012.40" y="158.00" width="52.00" height="52.00" rx="14" fill="#173840"/>
+<polyline points="1027.15,191.50 1034.65,184.00 1039.65,189.00 1049.65,176.50" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1040.90,176.50 1049.65,176.50 1049.65,185.25" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1297.60" y="120.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="1297.60" y="154.00" width="4.00" height="60.00" rx="2" fill="#FBBF24"/>
+<rect x="1317.60" y="158.00" width="52.00" height="52.00" rx="14" fill="#37352D"/>
+<text x="1343.60" y="190.75" font-size="18.8" font-weight="700" fill="#FBBF24" text-anchor="middle">%</text>
+<rect x="1602.80" y="120.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="1602.80" y="154.00" width="4.00" height="60.00" rx="2" fill="#A78BFA"/>
+<rect x="1622.80" y="158.00" width="52.00" height="52.00" rx="14" fill="#2A2D4F"/>
+<text x="1648.80" y="190.75" font-size="18.8" font-weight="700" fill="#A78BFA" text-anchor="middle">#</text>
+<rect x="382.00" y="268.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="382.00" y="302.00" width="4.00" height="60.00" rx="2" fill="#818CF8"/>
+<rect x="402.00" y="306.00" width="52.00" height="52.00" rx="14" fill="#242D4F"/>
+<circle cx="428.00" cy="332.00" r="11.25" fill="none" stroke="#818CF8" stroke-width="2.4"/>
+<circle cx="428.00" cy="332.00" r="6.25" fill="none" stroke="#818CF8" stroke-width="2.4"/>
+<circle cx="428.00" cy="332.00" r="2.00" fill="#818CF8"/>
+<rect x="687.20" y="268.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="687.20" y="302.00" width="4.00" height="60.00" rx="2" fill="#2DD4BF"/>
+<rect x="707.20" y="306.00" width="52.00" height="52.00" rx="14" fill="#163946"/>
+<circle cx="733.20" cy="332.00" r="11.25" fill="none" stroke="#2DD4BF" stroke-width="2.4"/>
+<polyline points="727.58,332.62 731.33,336.38 738.83,328.25" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="992.40" y="268.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="992.40" y="302.00" width="4.00" height="60.00" rx="2" fill="#34D399"/>
+<rect x="1012.40" y="306.00" width="52.00" height="52.00" rx="14" fill="#173840"/>
+<polyline points="1038.40,342.00 1038.40,325.75" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030.90,332.00 1038.40,324.50 1045.90,332.00" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1029.65,320.75 1047.15,320.75" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1297.60" y="268.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="1297.60" y="302.00" width="4.00" height="60.00" rx="2" fill="#38BDF8"/>
+<rect x="1317.60" y="306.00" width="52.00" height="52.00" rx="14" fill="#18354F"/>
+<polyline points="1333.60,328.25 1353.60,328.25" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1333.60,335.75 1353.60,335.75" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1602.80" y="268.00" width="285.20" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="1602.80" y="302.00" width="4.00" height="60.00" rx="2" fill="#FB7185"/>
+<rect x="1622.80" y="306.00" width="52.00" height="52.00" rx="14" fill="#37293D"/>
+<polyline points="1648.80,322.00 1648.80,338.25" fill="none" stroke="#FB7185" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1641.30,332.00 1648.80,339.50 1656.30,332.00" fill="none" stroke="#FB7185" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1640.05,343.25 1657.55,343.25" fill="none" stroke="#FB7185" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.00" y="120.00" width="330.00" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="154.00" width="4.00" height="60.00" rx="2" fill="#94A3B8"/>
+<rect x="52.00" y="158.00" width="52.00" height="52.00" rx="14" fill="#273145"/>
+<circle cx="78.00" cy="184.00" r="11.25" fill="none" stroke="#94A3B8" stroke-width="2.4"/>
+<polyline points="78.00,177.75 78.00,184.00 83.00,186.50" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.00" y="268.00" width="330.00" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="302.00" width="4.00" height="60.00" rx="2" fill="#2DD4BF"/>
+<rect x="52.00" y="306.00" width="52.00" height="52.00" rx="14" fill="#163946"/>
+<rect x="68.00" y="323.25" width="20.00" height="18.75" rx="3.75" fill="none" stroke="#2DD4BF" stroke-width="2.4"/>
+<polyline points="68.00,329.50 88.00,329.50" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="73.00,320.75 73.00,325.75" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="83.00,320.75 83.00,325.75" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.00" y="416.00" width="330.00" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="450.00" width="4.00" height="60.00" rx="2" fill="#818CF8"/>
+<rect x="52.00" y="454.00" width="52.00" height="52.00" rx="14" fill="#242D4F"/>
+<polygon points="78.00,470.00 88.00,476.25 78.00,482.50 68.00,476.25" fill="none" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="68.00,481.88 78.00,488.12 88.00,481.88" fill="none" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.00" y="564.00" width="330.00" height="128.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="598.00" width="4.00" height="60.00" rx="2" fill="#FBBF24"/>
+<rect x="52.00" y="602.00" width="52.00" height="52.00" rx="14" fill="#37352D"/>
+<rect x="68.62" y="630.50" width="4.38" height="7.50" rx="1.25" fill="#FBBF24"/>
+<rect x="75.75" y="625.50" width="4.38" height="12.50" rx="1.25" fill="#FBBF24"/>
+<rect x="83.00" y="618.62" width="4.38" height="19.38" rx="1.25" fill="#FBBF24"/>
+<rect x="32.00" y="712.00" width="330.00" height="336.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="738.00" width="4.00" height="40.00" rx="2" fill="#2DD4BF"/>
+<text x="54.00" y="752.00" font-size="16.0" font-weight="700" fill="#F1F5FB" text-anchor="start">Acumulado por mês</text>
+<text x="54.00" y="772.00" font-size="12.0" font-weight="400" fill="#8FA3BF" text-anchor="start">Ano vigente × ano anterior</text>
+<rect x="382.00" y="416.00" width="1506.00" height="632.00" rx="16" fill="#121B2F" stroke="#22304D" stroke-width="1" filter="url(#sh)"/>
+<rect x="382.00" y="442.00" width="4.00" height="40.00" rx="2" fill="#2DD4BF"/>
+<text x="406.00" y="458.00" font-size="18.0" font-weight="700" fill="#F1F5FB" text-anchor="start">Evolução do acumulado por mês</text>
+<text x="406.00" y="480.00" font-size="12.0" font-weight="400" fill="#8FA3BF" text-anchor="start">Acumulado do ano vigente</text>
+<circle cx="1718.00" cy="452.00" r="5.00" fill="#2DD4BF"/>
+<text x="1732.00" y="457.00" font-size="12.0" font-weight="500" fill="#8FA3BF" text-anchor="start">Ano vigente</text>
+</svg>

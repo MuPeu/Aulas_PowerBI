@@ -1,0 +1,47 @@
+table d_Fabricante
+	lineageTag: f99607a0-3dd0-42e3-a790-7e1c30cc8a3f
+
+	column 'ID Fabricante'
+		dataType: string
+		lineageTag: 214e4e90-c639-4ff5-a067-8a73569128fa
+		summarizeBy: none
+		sourceColumn: ID Fabricante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fabricante
+		dataType: string
+		lineageTag: c4bfa7e8-ccf6-40cd-8d02-2f6612790fd4
+		summarizeBy: none
+		sourceColumn: Fabricante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Logo
+		dataType: string
+		lineageTag: 630c8848-7e6a-419f-a265-94e23e49ab8c
+		summarizeBy: none
+		sourceColumn: Logo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_Fabricante = m
+		mode: import
+		queryGroup: Dimensão
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\USSales\bi_dimensions.xlsx"), null, true),
+				    manufacturer_Sheet = Fonte{[Item="manufacturer",Kind="Sheet"]}[Data],
+				    #"Linhas Superiores Removidas" = Table.Skip(manufacturer_Sheet,1),
+				    #"Linhas Inferiores Removidas" = Table.RemoveLastN(#"Linhas Superiores Removidas",3),
+				    #"Tabela Transposta" = Table.Transpose(#"Linhas Inferiores Removidas"),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(#"Tabela Transposta", [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ManufacturerID", type text}, {"Manufacturer", type text}, {"Logo", type text}}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Tipo Alterado",{{"ManufacturerID", "ID Fabricante"}, {"Manufacturer", "Fabricante"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
