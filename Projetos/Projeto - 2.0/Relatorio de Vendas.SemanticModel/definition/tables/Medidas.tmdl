@@ -1,0 +1,84 @@
+table Medidas
+	lineageTag: 589ebe79-7f97-408d-8ce2-d755eaf1ede7
+
+	measure 'Total Vendido' = SUM(f_Vendas[Receita])
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: bf870b0f-2d5d-41f7-b80d-16e8e5cc4ce0
+
+	measure 'Número de Vendas Realizadas' = COUNTROWS(f_Vendas)
+		formatString: #,0
+		lineageTag: 12b2d1d0-d76e-4047-851a-46cbcc24c872
+
+	measure 'Custo Total' = SUMX(f_Vendas, f_Vendas[Unidades] * RELATED(d_Produto[Custo]))
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: c4250689-af86-412c-b284-99e938e99bfe
+
+	measure 'Lucro Total' = [Total Vendido] - [Custo Total]
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 3d75cf90-a265-469f-84a0-987d2be9e590
+
+	measure 'Margem de Lucro (%)' = DIVIDE([Lucro Total], [Total Vendido])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bf714956-df7a-4563-86c4-1b0767398a24
+
+	measure 'Total Metas' = SUM(f_Metas[Meta])
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 6acc9f7d-cfad-4de4-9b32-59db4bd5d363
+
+	measure 'Meta Atingida (%)' = [Total Vendido]/[Total Metas]
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 0c8ff652-b185-4707-93ed-7d064bb31bbe
+
+	measure 'Receita Máxima' = MAX(f_Vendas[Receita])
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 430214e2-22cb-4b31-b562-f446b00ed454
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Receita Média' = AVERAGE(f_Vendas[Receita])
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: b304e217-7309-475e-8c02-080645362c54
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Receita Mínima' = MIN(f_Vendas[Receita])
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 113d29cd-63d2-418d-82b8-13627e1d03eb
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Lucro Ano Anterior' = CALCULATE([Lucro Total], SAMEPERIODLASTYEAR('d_Calendário'[Data]))
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: aa515c6b-424c-4313-b33b-bd157c923b95
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Acumulado Ano Vigente' = CALCULATE([Lucro Total], CALCULATETABLE(DATESYTD('d_Calendário'[Data]), 'd_Calendário'[Verificação Venda] = TRUE()))
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 7fd1370c-b79e-41a5-809a-39f1fec1c761
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Acumulado Ano Anterior' = CALCULATE([Lucro Total],SAMEPERIODLASTYEAR(DATESYTD('d_Calendário'[Data])))
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 37d8e0da-3db0-4a84-9532-5470dff572e0
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Taxa de Crecimento Anual (%)' = DIVIDE([Lucro Total] - [Lucro Ano Anterior], [Lucro Ano Anterior])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 339b7735-5f1c-4161-bd76-ac74e7ea09b5
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Colunas Removidas" = Table.RemoveColumns(Fonte,{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

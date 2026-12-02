@@ -1,0 +1,34 @@
+table d_País
+	lineageTag: fbecf13e-06db-4eb2-883a-0e4052d23f4a
+
+	column País
+		dataType: string
+		lineageTag: 58ebbd5c-c501-4bb8-85a0-0ec241e34d0e
+		summarizeBy: none
+		sourceColumn: País
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_País = m
+		mode: import
+		queryGroup: Dimensão
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\USSales\bi_dimensions.xlsx"), null, true),
+				    geo_Sheet = Fonte{[Item="geo",Kind="Sheet"]}[Data],
+				    #"Linhas Superiores Removidas" = Table.Skip(geo_Sheet,3),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(#"Linhas Superiores Removidas", [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"Zip", type text}, {"City", type text}, {"State", type text}, {"Region", type text}, {"District", type text}, {"Country", type text}}),
+				    #"Personalização Adicionada" = Table.AddColumn(#"Tipo Alterado", "Chave_ZIP", each [Zip]&[Country]),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Personalização Adicionada",{{"Chave_ZIP", type text}}),
+				    #"Colunas Reordenadas" = Table.ReorderColumns(#"Tipo Alterado1",{"Chave_ZIP", "Zip", "City", "State", "Region", "District", "Country"}),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"Colunas Reordenadas",{"Country"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas"),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Duplicatas Removidas",{{"Country", "País"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,95 @@
+table f_Vendas
+	lineageTag: 0a6e8a51-a674-4576-92e5-2288e3dea4cf
+
+	column 'ID Produto'
+		dataType: string
+		lineageTag: afd2c04c-101c-42c2-88e7-d71cc5a07dd7
+		summarizeBy: none
+		sourceColumn: ID Produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 59cf61de-69a4-46d7-86d0-aaaf673cc4b4
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Zip
+		dataType: string
+		lineageTag: 7002e5b4-c74c-4b89-bd05-d4cdd9876502
+		summarizeBy: none
+		sourceColumn: Zip
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unidades
+		dataType: int64
+		formatString: 0
+		lineageTag: ee963883-37a7-4914-8ace-c744d367e5e3
+		summarizeBy: sum
+		sourceColumn: Unidades
+
+		annotation SummarizationSetBy = Automatic
+
+	column Receita
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 17266788-46aa-48cb-9fd1-c7f8a2dc436d
+		summarizeBy: sum
+		sourceColumn: Receita
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column País
+		dataType: string
+		lineageTag: 4ced0085-9c31-4e84-8ddf-d65d84e2570f
+		summarizeBy: none
+		sourceColumn: País
+
+		annotation SummarizationSetBy = Automatic
+
+	column Chave_ZIP
+		dataType: string
+		lineageTag: 9a534945-b3e6-4d13-b575-09c3525aa2ff
+		summarizeBy: none
+		sourceColumn: Chave_ZIP
+
+		annotation SummarizationSetBy = Automatic
+
+	partition f_Vendas = m
+		mode: import
+		queryGroup: Fato
+		source =
+				let
+				    Fonte = Folder.Files("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\InternationalSales"),
+				    #"Arquivos Ocultos Filtrados1" = Table.SelectRows(Fonte, each [Attributes]?[Hidden]? <> true),
+				    #"Invocar Função Personalizada1" = Table.AddColumn(#"Arquivos Ocultos Filtrados1", "Transformar Arquivo", each #"Transformar Arquivo"([Content])),
+				    #"Colunas Renomeadas1" = Table.RenameColumns(#"Invocar Função Personalizada1", {"Name", "Nome da Origem"}),
+				    #"Outras Colunas Removidas1" = Table.SelectColumns(#"Colunas Renomeadas1", {"Nome da Origem", "Transformar Arquivo"}),
+				    #"Coluna de Tabela Expandida1" = Table.ExpandTableColumn(#"Outras Colunas Removidas1", "Transformar Arquivo", Table.ColumnNames(#"Transformar Arquivo"(#"Arquivo de Amostra"))),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Coluna de Tabela Expandida1",{"Nome da Origem"}),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(#"Colunas Removidas", [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ProductID", type text}, {"Date", type date}, {"Zip", type text}, {"Units", Int64.Type}}),
+				    #"Tipo Alterado com Localidade" = Table.TransformColumnTypes(#"Tipo Alterado", {{"Revenue", Currency.Type}}, "en-US"),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Tipo Alterado com Localidade",{{"Country", type text}}),
+				    #"Consulta Acrescentada" = Table.Combine({#"Tipo Alterado1", #"Vendas US"}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Consulta Acrescentada",null,"USA",Replacer.ReplaceValue,{"Country"}),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Valor Substituído", each ([ProductID] <> "ProductID")),
+				    #"Coluna Mesclada Inserida" = Table.AddColumn(#"Linhas Filtradas", "Chave_ZIP", each Text.Combine({[Zip], [Country]}), type text),
+				    #"Colunas Reordenadas" = Table.ReorderColumns(#"Coluna Mesclada Inserida",{"Chave_ZIP", "ProductID", "Date", "Zip", "Units", "Revenue", "Country"}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Colunas Reordenadas",{{"ProductID", "ID Produto"}, {"Date", "Data"}, {"Units", "Unidades"}, {"Revenue", "Receita"}, {"Country", "País"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

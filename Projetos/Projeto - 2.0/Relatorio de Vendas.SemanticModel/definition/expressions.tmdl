@@ -1,0 +1,68 @@
+expression Parâmetro1 = #"Arquivo de Amostra" meta [IsParameterQuery=true, BinaryIdentifier=#"Arquivo de Amostra", Type="Binary", IsParameterQueryRequired=true]
+	lineageTag: 8e19dcf7-d01f-4de6-8e0b-77e0ef94c224
+	queryGroup: 'Transformar Arquivo de InternationalSales\Consultas Auxiliares'
+
+	annotation PBI_ResultType = Binary
+
+expression 'Arquivo de Amostra' =
+		let
+		    Fonte = Folder.Files("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\InternationalSales"),
+		    Navegação1 = Fonte{0}[Content]
+		in
+		    Navegação1
+	lineageTag: 80455181-adc6-41c0-a56e-fd2242fa535a
+	queryGroup: 'Transformar Arquivo de InternationalSales\Consultas Auxiliares'
+
+	annotation PBI_ResultType = Binary
+
+	annotation PBI_NavigationStepName = Navegação
+
+expression 'Transformar o Arquivo de Exemplo' =
+		let
+		    Fonte = Csv.Document(Parâmetro1,[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None])
+		in
+		    Fonte
+	lineageTag: 640ea075-524b-4cd7-9769-f2bcfea960f9
+	queryGroup: 'Transformar Arquivo de InternationalSales'
+
+	annotation PBI_ResultType = Table
+
+expression 'Transformar Arquivo' =
+		let
+		    Fonte = (Parâmetro1 as binary) => let
+		    Fonte = Csv.Document(Parâmetro1,[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None])
+		in
+		    Fonte
+		in
+		    Fonte
+	lineageTag: 2f59c3f9-b073-4650-a35f-241da5b7c15f
+	queryGroup: 'Transformar Arquivo de InternationalSales\Consultas Auxiliares'
+
+	annotation PBI_ResultType = Function
+
+expression 'Vendas US' =
+		let
+		    Fonte = Csv.Document(File.Contents("D:\Murilo\Aulas_PowerBI\Projetos\Projeto\USSales\sales.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+		    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+		    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ProductID", type text}, {"Date", type date}, {"Zip", type text}, {"Units", Int64.Type}}),
+		    #"Tipo Alterado com Localidade" = Table.TransformColumnTypes(#"Tipo Alterado", {{"Revenue", Currency.Type}}, "en-US")
+		in
+		    #"Tipo Alterado com Localidade"
+	lineageTag: 11fce37e-a72d-422c-bb1a-52d4766b7819
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
+expression Consulta1 =
+		let
+		    Fonte = List.Dates
+		in
+		    Fonte
+	lineageTag: b0a38f11-98b0-42c6-8bd7-7f77dedb07b6
+	queryGroup: Fato
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Function
+

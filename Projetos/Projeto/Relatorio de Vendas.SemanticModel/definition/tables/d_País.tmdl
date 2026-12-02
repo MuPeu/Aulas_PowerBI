@@ -9,6 +9,51 @@ table d_País
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"d_País","TableItemName":"País (grupos)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column 'País (grupos)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('d_País'[País]),
+				"(Em branco)",
+				'd_País'[País] IN {"Nigeria"},
+				"África",
+				'd_País'[País] IN {"Canada",
+					"Mexico",
+					"USA"},
+				"América do Norte",
+				'd_País'[País] IN {"Japan"},
+				"Ásia",
+				'd_País'[País] IN {"Germany"},
+				"Europa",
+				'd_País'[País] IN {"Australia"},
+				"Oceania",
+				'd_País'[País]
+			)
+		lineageTag: a3c1ed8a-a323-41e0-aed8-d0019fe02e63
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "d_País"
+				          }
+				        },
+				        "Property": "País"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"d","Entity":"d_País"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"País"}}],"GroupItems":[{"DisplayName":"(Em branco)","BlankDefaultPlaceholder":true},{"DisplayName":"África","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"País"}}],"Values":[[{"Literal":{"Value":"'Nigeria'"}}]]}}},{"DisplayName":"América do Norte","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"País"}}],"Values":[[{"Literal":{"Value":"'Canada'"}}],[{"Literal":{"Value":"'Mexico'"}}],[{"Literal":{"Value":"'USA'"}}]]}}},{"DisplayName":"Ásia","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"País"}}],"Values":[[{"Literal":{"Value":"'Japan'"}}]]}}},{"DisplayName":"Europa","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"País"}}],"Values":[[{"Literal":{"Value":"'Germany'"}}]]}}},{"DisplayName":"Oceania","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"País"}}],"Values":[[{"Literal":{"Value":"'Australia'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
 	partition d_País = m
 		mode: import
 		queryGroup: Dimensão

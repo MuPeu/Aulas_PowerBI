@@ -17,11 +17,50 @@ table d_Fabricante
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"d_Fabricante","TableItemName":"Fabricante (grupos)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
 	column Logo
 		dataType: string
 		lineageTag: 630c8848-7e6a-419f-a265-94e23e49ab8c
 		summarizeBy: none
 		sourceColumn: Logo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fabricante (grupos)' =
+			SWITCH(
+				TRUE,
+				ISBLANK('d_Fabricante'[Fabricante]),
+				"(Em branco)",
+				'd_Fabricante'[Fabricante] IN {"VanArsdel"},
+				"Fabricante Princípal",
+				'd_Fabricante'[Fabricante] IN {"Aliqui",
+					"Currus",
+					"Pirum"},
+				"Fabricantes Secudários",
+				"Outro"
+			)
+		lineageTag: 4fc89e3a-4c24-4fea-8f4b-528577b3da74
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "d_Fabricante"
+				          }
+				        },
+				        "Property": "Fabricante"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"d","Entity":"d_Fabricante"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"Fabricante"}}],"GroupItems":[{"DisplayName":"(Em branco)","BlankDefaultPlaceholder":true},{"DisplayName":"Fabricante Princípal","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"Fabricante"}}],"Values":[[{"Literal":{"Value":"'VanArsdel'"}}]]}}},{"DisplayName":"Fabricantes Secudários","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"Fabricante"}}],"Values":[[{"Literal":{"Value":"'Aliqui'"}}],[{"Literal":{"Value":"'Currus'"}}],[{"Literal":{"Value":"'Pirum'"}}]]}}},{"DisplayName":"Outro"}]}
 
 		annotation SummarizationSetBy = Automatic
 

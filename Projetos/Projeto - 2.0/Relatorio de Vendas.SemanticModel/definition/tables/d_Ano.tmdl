@@ -1,0 +1,29 @@
+table d_Ano
+	lineageTag: 393ed402-e691-4697-97ed-c199b3cb3030
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 63b02e7d-0d81-463d-bfd0-d5abee29b524
+		summarizeBy: none
+		sourceColumn: Ano
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_Ano = m
+		mode: import
+		queryGroup: Dimensão
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("ZZGxDsIgEIbfhZmBA47CaBxMTHQxTk0Hoo1potVUTfTthZbg0Y7lu/v5P1rXbPV+vgZ/7TzjDIVUprKOWxW+pADHGl6zte/9OXJAI5RBbpDiTTvcfP8NRw6Nsmg4Ssq3/uH7cKBkwM4iryzFu/bTne4xPd5u3Tx+313aYawHMA7M84+HVeyOCUqgkOrpPDJOSFHaxXoLSuScwShf4OwGaVkjxcQNRnsuC07cZJJXRf7kpqf/kl8mwcLNpf20DqVbKB7aYb4eZnL57ZWhA1lPTAFca4qzXoi2ahH/t3NRfsGTnF3C5gc=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Country = _t, Meta = _t, Ano = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Country", type text}, {"Meta", Currency.Type}, {"Ano", Int64.Type}}),
+				    #"Data Inserida" = Table.AddColumn(#"Tipo Alterado", "Data", each Date.From(Text.From([Ano], "pt-BR")), type date),
+				    #"Outras Colunas Removidas" = Table.SelectColumns(#"Data Inserida",{"Ano"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

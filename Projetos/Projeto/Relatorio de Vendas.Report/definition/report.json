@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Vendas_Neo_Dark9581930362604678.json",
+      "name": "Vendas_Verde_Dark2588390598874759.json",
       "reportVersionAtImport": {
         "visual": "2.14.0",
         "report": "3.4.0",
@@ -28,6 +28,19 @@
             "expr": {
               "Literal": {
                 "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
               }
             }
           }
@@ -52,13 +65,38 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "fundo_pagina121540959286630468.png",
-          "path": "fundo_pagina121540959286630468.png",
+          "name": "bar-chart-search-detail1842915162162051.png",
+          "path": "bar-chart-search-detail1842915162162051.png",
           "type": "Image"
         },
         {
-          "name": "Vendas_Neo_Dark9581930362604678.json",
-          "path": "Vendas_Neo_Dark9581930362604678.json",
+          "name": "chart-bar-arrow9993422964303612.png",
+          "path": "chart-bar-arrow9993422964303612.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo_verde3513495597414451.png",
+          "path": "fundo_verde3513495597414451.png",
+          "type": "Image"
+        },
+        {
+          "name": "map-city21449523005970839.png",
+          "path": "map-city21449523005970839.png",
+          "type": "Image"
+        },
+        {
+          "name": "moneybag-dollar5771160229657784.png",
+          "path": "moneybag-dollar5771160229657784.png",
+          "type": "Image"
+        },
+        {
+          "name": "senai_logo6157366509448613.png",
+          "path": "senai_logo6157366509448613.png",
+          "type": "Image"
+        },
+        {
+          "name": "Vendas_Verde_Dark2588390598874759.json",
+          "path": "Vendas_Verde_Dark2588390598874759.json",
           "type": "CustomTheme"
         }
       ]
@@ -70,7 +108,6 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true,
-    "filterPaneHiddenInEditMode": true,
     "useDefaultAggregateDisplayName": true,
     "queryLimitOption": "None",
     "customMemoryLimit": "1048576",
