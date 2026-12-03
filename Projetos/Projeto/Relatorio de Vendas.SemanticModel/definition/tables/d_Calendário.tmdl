@@ -46,8 +46,11 @@ table d_Calendário
 		lineageTag: 0ed54420-fee3-4a11-8ea5-6fa3443ca225
 		summarizeBy: none
 		sourceColumn: Nome do Mês
+		sortByColumn: Mês
 
 		changedProperty = IsHidden
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 

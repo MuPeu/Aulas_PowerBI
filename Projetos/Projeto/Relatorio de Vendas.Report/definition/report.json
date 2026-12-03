@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Vendas_Verde_Dark2588390598874759.json",
+      "name": "Vendas_Verde_Dark030772871384110445.json",
       "reportVersionAtImport": {
         "visual": "2.14.0",
         "report": "3.4.0",
@@ -75,6 +75,16 @@
           "type": "Image"
         },
         {
+          "name": "fundo_ano_vs_ano5756001706944334.png",
+          "path": "fundo_ano_vs_ano5756001706944334.png",
+          "type": "Image"
+        },
+        {
+          "name": "fundo_relatorio_vendas6035406705978261.png",
+          "path": "fundo_relatorio_vendas6035406705978261.png",
+          "type": "Image"
+        },
+        {
           "name": "fundo_verde3513495597414451.png",
           "path": "fundo_verde3513495597414451.png",
           "type": "Image"
@@ -95,8 +105,8 @@
           "type": "Image"
         },
         {
-          "name": "Vendas_Verde_Dark2588390598874759.json",
-          "path": "Vendas_Verde_Dark2588390598874759.json",
+          "name": "Vendas_Verde_Dark030772871384110445.json",
+          "path": "Vendas_Verde_Dark030772871384110445.json",
           "type": "CustomTheme"
         }
       ]
@@ -108,6 +118,7 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true,
+    "filterPaneHiddenInEditMode": true,
     "useDefaultAggregateDisplayName": true,
     "queryLimitOption": "None",
     "customMemoryLimit": "1048576",

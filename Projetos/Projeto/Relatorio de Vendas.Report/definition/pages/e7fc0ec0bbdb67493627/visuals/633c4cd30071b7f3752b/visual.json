@@ -4,7 +4,7 @@
   "position": {
     "x": 1146,
     "y": 748,
-    "z": 0,
+    "z": 19000,
     "height": 286,
     "width": 728,
     "tabOrder": 0
@@ -150,6 +150,19 @@
               "expr": {
                 "Literal": {
                   "Value": "5D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gráfico Mapa'"
                 }
               }
             }

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Segoe UI, Inter, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity=".43"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05100B"/><stop offset="1" stop-color="#0A1D15"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#10B981" stop-opacity="0.242"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#A3E635" stop-opacity="0.154"/><stop offset="1" stop-color="#A3E635" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.088"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+<linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10B981"/><stop offset=".5" stop-color="#A3E635"/><stop offset="1" stop-color="#6EE7B7"/></linearGradient>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<circle cx="240" cy="-40" r="640" fill="url(#g1)"/>
+<circle cx="1760" cy="1070" r="780" fill="url(#g2)"/>
+<circle cx="1100" cy="420" r="460" fill="url(#g3)"/>
+<rect x="0" y="0" width="1920" height="5" fill="url(#top)"/>
+<rect x="32.00" y="26.00" width="48.00" height="48.00" rx="12" fill="#114431" stroke="#107250" stroke-width="1"/>
+<rect x="44.00" y="50.00" width="8.00" height="12.00" rx="2" fill="#10B981"/>
+<rect x="53.00" y="42.00" width="8.00" height="20.00" rx="2" fill="#10B981"/>
+<rect x="62.00" y="34.00" width="8.00" height="28.00" rx="2" fill="#10B981"/>
+<text x="100.00" y="52.00" font-size="30.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Relatório de Vendas</text>
+<text x="101.00" y="76.00" font-size="14.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Comparativo de lucro entre o ano atual e o anterior</text>
+<rect x="1508.00" y="24.00" width="380.00" height="56.00" rx="28" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<circle cx="1538.00" cy="52.00" r="5.00" fill="#10B981"/>
+<text x="1554.00" y="57.00" font-size="12.0" font-weight="700" fill="#10B981" text-anchor="start">ÚLTIMA ATUALIZAÇÃO</text>
+<rect x="1724.00" y="38.00" width="1.00" height="28.00" rx="0" fill="#2A5240"/>
+<rect x="32.00" y="120.00" width="300.00" height="217.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="146.00" width="4.00" height="40.00" rx="2" fill="#10B981"/>
+<rect x="54.00" y="142.00" width="48.00" height="48.00" rx="12.96" fill="#11412F"/>
+<polyline points="65.95,174.03 73.98,166.00 79.34,171.35 90.05,157.97" fill="none" stroke="#10B981" stroke-width="2.615384615384615" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="80.68,157.97 90.05,157.97 90.05,167.34" fill="none" stroke="#10B981" stroke-width="2.615384615384615" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116.00" y="164.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Lucro Ano Atual</text>
+<text x="116.00" y="185.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Acumulado do ano selecionado</text>
+<rect x="32.00" y="357.00" width="300.00" height="217.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="383.00" width="4.00" height="40.00" rx="2" fill="#6EE7B7"/>
+<rect x="54.00" y="379.00" width="48.00" height="48.00" rx="12.96" fill="#204837"/>
+<circle cx="78.00" cy="403.00" r="12.05" fill="none" stroke="#6EE7B7" stroke-width="2.615384615384615"/>
+<polyline points="78.00,396.31 78.00,403.00 83.35,405.68" fill="none" stroke="#6EE7B7" stroke-width="2.615384615384615" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116.00" y="401.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Lucro Ano Anterior</text>
+<text x="116.00" y="422.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Mesmo período do ano passado</text>
+<rect x="32.00" y="594.00" width="300.00" height="217.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="620.00" width="4.00" height="40.00" rx="2" fill="#A3E635"/>
+<rect x="54.00" y="616.00" width="48.00" height="48.00" rx="12.96" fill="#284823"/>
+<text x="78.00" y="647.23" font-size="20.1" font-weight="700" fill="#A3E635" text-anchor="middle">%</text>
+<text x="116.00" y="638.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Margem de Lucro</text>
+<text x="116.00" y="659.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Lucro sobre a receita</text>
+<rect x="32.00" y="831.00" width="300.00" height="217.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="32.00" y="857.00" width="4.00" height="40.00" rx="2" fill="#34D399"/>
+<rect x="54.00" y="853.00" width="48.00" height="48.00" rx="12.96" fill="#174533"/>
+<circle cx="78.00" cy="877.00" r="12.05" fill="none" stroke="#34D399" stroke-width="2.615384615384615"/>
+<circle cx="78.00" cy="877.00" r="6.69" fill="none" stroke="#34D399" stroke-width="2.615384615384615"/>
+<circle cx="78.00" cy="877.00" r="2.14" fill="#34D399"/>
+<text x="116.00" y="875.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Atingimento da Meta</text>
+<text x="116.00" y="896.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Realizado × meta (%)</text>
+<rect x="352.00" y="120.00" width="520.00" height="84.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="368.00" y="142.00" width="40.00" height="40.00" rx="10.8" fill="#11412F"/>
+<rect x="379.08" y="154.19" width="17.85" height="16.73" rx="3.35" fill="none" stroke="#10B981" stroke-width="2.246153846153846"/>
+<polyline points="379.08,159.77 396.92,159.77" fill="none" stroke="#10B981" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383.54,151.96 383.54,156.42" fill="none" stroke="#10B981" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392.46,151.96 392.46,156.42" fill="none" stroke="#10B981" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420.00" y="151.00" font-size="12.0" font-weight="700" fill="#10B981" text-anchor="start">ANO</text>
+<rect x="892.00" y="120.00" width="318.67" height="84.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="908.00" y="142.00" width="40.00" height="40.00" rx="10.8" fill="#204837"/>
+<circle cx="928.00" cy="162.00" r="10.04" fill="none" stroke="#6EE7B7" stroke-width="2.246153846153846"/>
+<polyline points="917.96,162.00 938.04,162.00" fill="none" stroke="#6EE7B7" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="932.68,162.00 932.52,164.60 932.06,167.02 931.31,169.10 930.34,170.69 929.21,171.70 928.00,172.04 926.79,171.70 925.66,170.69 924.69,169.10 923.94,167.02 923.48,164.60 923.32,162.00 923.48,159.40 923.94,156.98 924.69,154.90 925.66,153.31 926.79,152.30 928.00,151.96 929.21,152.30 930.34,153.31 931.31,154.90 932.06,156.98 932.52,159.40" fill="none" stroke="#6EE7B7" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="960.00" y="151.00" font-size="12.0" font-weight="700" fill="#6EE7B7" text-anchor="start">PAÍS</text>
+<rect x="1230.67" y="120.00" width="318.67" height="84.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="1246.67" y="142.00" width="40.00" height="40.00" rx="10.8" fill="#284823"/>
+<polygon points="1256.63,170.92 1256.63,160.88 1263.32,165.35 1263.32,160.88 1270.01,165.35 1270.01,155.31 1274.47,155.31 1274.47,170.92" fill="none" stroke="#A3E635" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1256.63,170.92 1276.71,170.92" fill="none" stroke="#A3E635" stroke-width="2.246153846153846" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1298.67" y="151.00" font-size="12.0" font-weight="700" fill="#A3E635" text-anchor="start">FABRICANTE</text>
+<rect x="1569.33" y="120.00" width="318.67" height="84.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="1585.33" y="142.00" width="40.00" height="40.00" rx="10.8" fill="#174533"/>
+<rect x="1596.41" y="153.08" width="7.81" height="7.81" rx="2.01" fill="none" stroke="#34D399" stroke-width="2.246153846153846"/>
+<rect x="1606.45" y="153.08" width="7.81" height="7.81" rx="2.01" fill="none" stroke="#34D399" stroke-width="2.246153846153846"/>
+<rect x="1596.41" y="163.12" width="7.81" height="7.81" rx="2.01" fill="none" stroke="#34D399" stroke-width="2.246153846153846"/>
+<rect x="1606.45" y="163.12" width="7.81" height="7.81" rx="2.01" fill="none" stroke="#34D399" stroke-width="2.246153846153846"/>
+<text x="1637.33" y="151.00" font-size="12.0" font-weight="700" fill="#34D399" text-anchor="start">SEGMENTO</text>
+<rect x="352.00" y="224.00" width="936.00" height="402.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="352.00" y="250.00" width="4.00" height="40.00" rx="2" fill="#10B981"/>
+<rect x="374.00" y="246.00" width="36.00" height="36.00" rx="9.72" fill="#11412F"/>
+<polyline points="382.97,270.02 388.99,264.00 393.00,268.02 401.03,257.98" fill="none" stroke="#10B981" stroke-width="2.0615384615384613" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="394.01,257.98 401.03,257.98 401.03,265.00" fill="none" stroke="#10B981" stroke-width="2.0615384615384613" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="424.00" y="262.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Lucro Total</text>
+<text x="424.00" y="283.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Lucro mensal: ano atual × ano anterior</text>
+<polyline points="988.00,264.00 1018.00,264.00" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1003.00" cy="264.00" r="4.00" fill="#10B981"/>
+<text x="1028.00" y="268.00" font-size="13.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Ano atual</text>
+<polyline points="1128.00,264.00 1135.00,264.00" fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1140.00,264.00 1147.00,264.00" fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1152.00,264.00 1158.00,264.00" fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1143.00" cy="264.00" r="4.00" fill="#6EE7B7"/>
+<text x="1168.00" y="268.00" font-size="13.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Ano anterior</text>
+<rect x="352.00" y="646.00" width="936.00" height="402.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="352.00" y="672.00" width="4.00" height="40.00" rx="2" fill="#6EE7B7"/>
+<rect x="374.00" y="668.00" width="36.00" height="36.00" rx="9.72" fill="#204837"/>
+<polygon points="382.97,694.03 382.97,687.00 388.99,682.49 394.01,687.51 401.03,678.97 401.03,694.03" fill="none" stroke="#6EE7B7" stroke-width="2.0615384615384613" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="424.00" y="684.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Lucro Acumulado</text>
+<text x="424.00" y="705.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Evolução acumulada ao longo do ano</text>
+<polyline points="988.00,686.00 1018.00,686.00" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1003.00" cy="686.00" r="4.00" fill="#10B981"/>
+<text x="1028.00" y="690.00" font-size="13.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Ano atual</text>
+<polyline points="1128.00,686.00 1135.00,686.00" fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1140.00,686.00 1147.00,686.00" fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1152.00,686.00 1158.00,686.00" fill="none" stroke="#6EE7B7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1143.00" cy="686.00" r="4.00" fill="#6EE7B7"/>
+<text x="1168.00" y="690.00" font-size="13.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Ano anterior</text>
+<rect x="1308.00" y="224.00" width="580.00" height="824.00" rx="16" fill="#112A1F" stroke="#2A5240" stroke-width="1" filter="url(#sh)"/>
+<rect x="1308.00" y="250.00" width="4.00" height="40.00" rx="2" fill="#A3E635"/>
+<rect x="1330.00" y="246.00" width="36.00" height="36.00" rx="9.72" fill="#284823"/>
+<rect x="1339.97" y="255.97" width="7.03" height="7.03" rx="1.81" fill="none" stroke="#A3E635" stroke-width="2.0615384615384613"/>
+<rect x="1349.00" y="255.97" width="7.03" height="7.03" rx="1.81" fill="none" stroke="#A3E635" stroke-width="2.0615384615384613"/>
+<rect x="1339.97" y="265.00" width="7.03" height="7.03" rx="1.81" fill="none" stroke="#A3E635" stroke-width="2.0615384615384613"/>
+<rect x="1349.00" y="265.00" width="7.03" height="7.03" rx="1.81" fill="none" stroke="#A3E635" stroke-width="2.0615384615384613"/>
+<text x="1380.00" y="262.00" font-size="17.0" font-weight="700" fill="#F4FFF8" text-anchor="start">Lucro por Categoria</text>
+<text x="1380.00" y="283.00" font-size="13.0" font-weight="400" fill="#A9CDB9" text-anchor="start">Comparativo YoY por categoria e subcategoria</text>
+<rect x="1322.00" y="1000.00" width="552.00" height="1.00" rx="0" fill="#2A5240"/>
+<circle cx="1338.00" cy="1024.00" r="5.00" fill="#4ADE80"/>
+<text x="1350.00" y="1029.00" font-size="12.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Crescimento</text>
+<polygon points="1478.00,1029.00 1484.00,1019.00 1490.00,1029.00" fill="none" stroke="#FACC15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1498.00" y="1029.00" font-size="12.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Estável</text>
+<polygon points="1578.00,1024.00 1583.00,1018.00 1588.00,1024.00 1583.00,1030.00" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1598.00" y="1029.00" font-size="12.0" font-weight="500" fill="#A9CDB9" text-anchor="start">Queda</text>
+</svg>
