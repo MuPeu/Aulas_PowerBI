@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "0fde01f143ad63f22196",
+  "displayName": "Mobile (Relatório Ano x Ano)",
+  "displayOption": "FitToPage",
+  "height": 1960,
+  "width": 360,
+  "visibility": "HiddenInViewMode"
+}

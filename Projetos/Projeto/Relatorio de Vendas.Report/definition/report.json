@@ -65,8 +65,18 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "bar-chart-search-detail044598754621138936.png",
+          "path": "bar-chart-search-detail044598754621138936.png",
+          "type": "Image"
+        },
+        {
           "name": "bar-chart-search-detail1842915162162051.png",
           "path": "bar-chart-search-detail1842915162162051.png",
+          "type": "Image"
+        },
+        {
+          "name": "Captura_de_tela_2026-12-09_1644891888350663406.png",
+          "path": "Captura_de_tela_2026-12-09_1644891888350663406.png",
           "type": "Image"
         },
         {
@@ -97,6 +107,11 @@
         {
           "name": "mobile_dashboard_background.png",
           "path": "mobile_dashboard_background.png",
+          "type": "Image"
+        },
+        {
+          "name": "moneybag-dollar4309217643584624.png",
+          "path": "moneybag-dollar4309217643584624.png",
           "type": "Image"
         },
         {
