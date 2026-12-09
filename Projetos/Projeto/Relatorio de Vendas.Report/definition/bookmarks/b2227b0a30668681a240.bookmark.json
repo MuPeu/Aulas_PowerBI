@@ -3,8 +3,7 @@
   "displayName": "Limpar Filtros (Relatório Ano x Ano)",
   "name": "b2227b0a30668681a240",
   "options": {
-    "targetVisualNames": [],
-    "preserveNewVisualVisibility": true
+    "targetVisualNames": []
   },
   "explorationState": {
     "version": "1.3",

@@ -95,6 +95,11 @@
           "type": "Image"
         },
         {
+          "name": "mobile_dashboard_background.png",
+          "path": "mobile_dashboard_background.png",
+          "type": "Image"
+        },
+        {
           "name": "moneybag-dollar5771160229657784.png",
           "path": "moneybag-dollar5771160229657784.png",
           "type": "Image"

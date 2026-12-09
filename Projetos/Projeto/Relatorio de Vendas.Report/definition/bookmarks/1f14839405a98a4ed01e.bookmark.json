@@ -3,8 +3,7 @@
   "displayName": "Mostrar Gráfico Coluna",
   "name": "1f14839405a98a4ed01e",
   "options": {
-    "targetVisualNames": [],
-    "preserveNewVisualVisibility": true
+    "targetVisualNames": []
   },
   "explorationState": {
     "version": "1.3",
