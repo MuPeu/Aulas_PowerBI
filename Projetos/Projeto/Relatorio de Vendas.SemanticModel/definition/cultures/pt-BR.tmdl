@@ -3003,138 +3003,6 @@ cultureInfo pt-BR
 			    }
 			  },
 			  "Relationships": {
-			    "d_calendário_data_hierarquia_de_data_has_d_calendário_data_mê": {
-			      "Binding": {
-			        "ConceptualEntity": "d_Calendário"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "d_calendário.data.hierarquia_de_data": {
-			          "Target": {
-			            "Entity": "d_calendário.data.hierarquia_de_data"
-			          }
-			        },
-			        "d_calendário.data.mê": {
-			          "Target": {
-			            "Entity": "d_calendário.data.mê"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "d_calendário.data.hierarquia_de_data"
-			            },
-			            "Object": {
-			              "Role": "d_calendário.data.mê"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "hierarquia_de_data_have_mê"
-			        }
-			      ]
-			    },
-			    "d_calendário_data_hierarquia_de_data_has_d_calendário_data_trimestre": {
-			      "Binding": {
-			        "ConceptualEntity": "d_Calendário"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "d_calendário.data.hierarquia_de_data": {
-			          "Target": {
-			            "Entity": "d_calendário.data.hierarquia_de_data"
-			          }
-			        },
-			        "d_calendário.data.trimestre": {
-			          "Target": {
-			            "Entity": "d_calendário.data.trimestre"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "d_calendário.data.hierarquia_de_data"
-			            },
-			            "Object": {
-			              "Role": "d_calendário.data.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "hierarquia_de_data_have_trimestres"
-			        }
-			      ]
-			    },
-			    "d_calendário_data_hierarquia_de_data_has_d_calendário_data_ano": {
-			      "Binding": {
-			        "ConceptualEntity": "d_Calendário"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "d_calendário.data.hierarquia_de_data": {
-			          "Target": {
-			            "Entity": "d_calendário.data.hierarquia_de_data"
-			          }
-			        },
-			        "d_calendário.data.ano": {
-			          "Target": {
-			            "Entity": "d_calendário.data.ano"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "d_calendário.data.hierarquia_de_data"
-			            },
-			            "Object": {
-			              "Role": "d_calendário.data.ano"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "hierarquia_de_data_have_anos"
-			        }
-			      ]
-			    },
-			    "d_calendário_data_has_hierarquia_de_data": {
-			      "Binding": {
-			        "ConceptualEntity": "d_Calendário"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "d_calendário.data": {
-			          "Target": {
-			            "Entity": "d_calendário.data"
-			          }
-			        },
-			        "d_calendário.data.hierarquia_de_data": {
-			          "Target": {
-			            "Entity": "d_calendário.data.hierarquia_de_data"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "d_calendário.data"
-			            },
-			            "Object": {
-			              "Role": "d_calendário.data.hierarquia_de_data"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "data_have_hierarquia_de_data"
-			        }
-			      ]
-			    },
 			    "f_meta_data_mê_has_f_meta_data_dia": {
 			      "Binding": {
 			        "ConceptualEntity": "f_Metas"
@@ -3395,7 +3263,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "hierarquia_de_data_have_mê1"
+			          "ID": "hierarquia_de_data_have_mê"
 			        }
 			      ]
 			    },
@@ -3428,7 +3296,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "hierarquia_de_data_have_trimestres1"
+			          "ID": "hierarquia_de_data_have_trimestres"
 			        }
 			      ]
 			    },
@@ -3461,7 +3329,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "hierarquia_de_data_have_anos1"
+			          "ID": "hierarquia_de_data_have_anos"
 			        }
 			      ]
 			    },
@@ -3494,7 +3362,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "data_have_hierarquia_de_data1"
+			          "ID": "data_have_hierarquia_de_data"
 			        }
 			      ]
 			    },
@@ -3887,15 +3755,15 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "medida_has_taxa_de_crecimento_anual": {
+			    "f_venda_has_medida_taxa_de_crecimento_anual": {
 			      "Binding": {
-			        "ConceptualEntity": "Medidas"
+			        "ConceptualEntity": "f_Vendas"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "medida": {
+			        "f_venda": {
 			          "Target": {
-			            "Entity": "medida"
+			            "Entity": "f_venda"
 			          }
 			        },
 			        "medida.taxa_de_crecimento_anual": {
@@ -3908,7 +3776,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "medida"
+			              "Role": "f_venda"
 			            },
 			            "Object": {
 			              "Role": "medida.taxa_de_crecimento_anual"
@@ -3916,19 +3784,52 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "medidas_have_taxa_de_crecimento_anual"
+			          "ID": "f_venda_have_taxa_de_crecimento_anual"
 			        }
 			      ]
 			    },
-			    "medida_has_acumulado_ano_anterior": {
+			    "d_produto_has_medida_taxa_de_crecimento_anual": {
 			      "Binding": {
-			        "ConceptualEntity": "Medidas"
+			        "ConceptualEntity": "d_Produto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "medida": {
+			        "d_produto": {
 			          "Target": {
-			            "Entity": "medida"
+			            "Entity": "d_produto"
+			          }
+			        },
+			        "medida.taxa_de_crecimento_anual": {
+			          "Target": {
+			            "Entity": "medida.taxa_de_crecimento_anual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_produto"
+			            },
+			            "Object": {
+			              "Role": "medida.taxa_de_crecimento_anual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_produtos_have_taxa_de_crecimento_anual"
+			        }
+			      ]
+			    },
+			    "f_venda_has_medida_acumulado_ano_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "f_Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_venda": {
+			          "Target": {
+			            "Entity": "f_venda"
 			          }
 			        },
 			        "medida.acumulado_ano_anterior": {
@@ -3941,7 +3842,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "medida"
+			              "Role": "f_venda"
 			            },
 			            "Object": {
 			              "Role": "medida.acumulado_ano_anterior"
@@ -3949,19 +3850,52 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "medidas_have_acumulado_ano_anterior"
+			          "ID": "f_venda_have_acumulado_ano_anterior"
 			        }
 			      ]
 			    },
-			    "medida_has_acumulado_ano_vigente": {
+			    "d_produto_has_medida_acumulado_ano_anterior": {
 			      "Binding": {
-			        "ConceptualEntity": "Medidas"
+			        "ConceptualEntity": "d_Produto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "medida": {
+			        "d_produto": {
 			          "Target": {
-			            "Entity": "medida"
+			            "Entity": "d_produto"
+			          }
+			        },
+			        "medida.acumulado_ano_anterior": {
+			          "Target": {
+			            "Entity": "medida.acumulado_ano_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_produto"
+			            },
+			            "Object": {
+			              "Role": "medida.acumulado_ano_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_produtos_have_acumulado_ano_anterior"
+			        }
+			      ]
+			    },
+			    "f_venda_has_medida_acumulado_ano_vigente": {
+			      "Binding": {
+			        "ConceptualEntity": "f_Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_venda": {
+			          "Target": {
+			            "Entity": "f_venda"
 			          }
 			        },
 			        "medida.acumulado_ano_vigente": {
@@ -3974,7 +3908,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "medida"
+			              "Role": "f_venda"
 			            },
 			            "Object": {
 			              "Role": "medida.acumulado_ano_vigente"
@@ -3982,19 +3916,52 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "medidas_have_acumulado_ano_vigente"
+			          "ID": "f_venda_have_acumulado_ano_vigente"
 			        }
 			      ]
 			    },
-			    "medida_has_lucro_ano_anterior": {
+			    "d_produto_has_medida_acumulado_ano_vigente": {
 			      "Binding": {
-			        "ConceptualEntity": "Medidas"
+			        "ConceptualEntity": "d_Produto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "medida": {
+			        "d_produto": {
 			          "Target": {
-			            "Entity": "medida"
+			            "Entity": "d_produto"
+			          }
+			        },
+			        "medida.acumulado_ano_vigente": {
+			          "Target": {
+			            "Entity": "medida.acumulado_ano_vigente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_produto"
+			            },
+			            "Object": {
+			              "Role": "medida.acumulado_ano_vigente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_produtos_have_acumulado_ano_vigente"
+			        }
+			      ]
+			    },
+			    "f_venda_has_medida_lucro_ano_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "f_Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_venda": {
+			          "Target": {
+			            "Entity": "f_venda"
 			          }
 			        },
 			        "medida.lucro_ano_anterior": {
@@ -4007,7 +3974,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "medida"
+			              "Role": "f_venda"
 			            },
 			            "Object": {
 			              "Role": "medida.lucro_ano_anterior"
@@ -4015,7 +3982,40 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "medidas_have_lucro_ano_anterior"
+			          "ID": "f_venda_have_lucro_ano_anterior"
+			        }
+			      ]
+			    },
+			    "d_produto_has_medida_lucro_ano_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "d_Produto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_produto": {
+			          "Target": {
+			            "Entity": "d_produto"
+			          }
+			        },
+			        "medida.lucro_ano_anterior": {
+			          "Target": {
+			            "Entity": "medida.lucro_ano_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_produto"
+			            },
+			            "Object": {
+			              "Role": "medida.lucro_ano_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_produtos_have_lucro_ano_anterior"
 			        }
 			      ]
 			    },
@@ -5576,6 +5576,138 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "f_venda_have_data"
+			        }
+			      ]
+			    },
+			    "d_calendário_data_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "d_Calendário"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendário.data": {
+			          "Target": {
+			            "Entity": "d_calendário.data"
+			          }
+			        },
+			        "d_calendário.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "d_calendário.data.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendário.data"
+			            },
+			            "Object": {
+			              "Role": "d_calendário.data.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_have_hierarquia_de_data1"
+			        }
+			      ]
+			    },
+			    "d_calendário_data_hierarquia_de_data_has_d_calendário_data_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "d_Calendário"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendário.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "d_calendário.data.hierarquia_de_data"
+			          }
+			        },
+			        "d_calendário.data.ano": {
+			          "Target": {
+			            "Entity": "d_calendário.data.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendário.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "d_calendário.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos1"
+			        }
+			      ]
+			    },
+			    "d_calendário_data_hierarquia_de_data_has_d_calendário_data_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "d_Calendário"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendário.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "d_calendário.data.hierarquia_de_data"
+			          }
+			        },
+			        "d_calendário.data.trimestre": {
+			          "Target": {
+			            "Entity": "d_calendário.data.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendário.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "d_calendário.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres1"
+			        }
+			      ]
+			    },
+			    "d_calendário_data_hierarquia_de_data_has_d_calendário_data_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "d_Calendário"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendário.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "d_calendário.data.hierarquia_de_data"
+			          }
+			        },
+			        "d_calendário.data.mê": {
+			          "Target": {
+			            "Entity": "d_calendário.data.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendário.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "d_calendário.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê1"
 			        }
 			      ]
 			    },

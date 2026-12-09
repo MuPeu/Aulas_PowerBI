@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainerMobileState/2.9.0/schema.json",
+  "position": {
+    "x": 0,
+    "y": 1412,
+    "z": 7000,
+    "height": 255.68051118210869,
+    "width": 324.00000000000006,
+    "tabOrder": 8000
+  },
+  "visualContainerObjects": {
+    "background": [],
+    "visualTooltip": [],
+    "padding": [],
+    "title": [
+      {
+        "properties": {
+          "show": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          },
+          "text": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top 10 produtos mais vendidos'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "subTitle": [
+      {
+        "properties": {
+          "fontColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#A9CDB9'"
+                  }
+                }
+              }
+            }
+          },
+          "text": {
+            "expr": {
+              "Literal": {
+                "Value": "'Por valor vendido'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}
