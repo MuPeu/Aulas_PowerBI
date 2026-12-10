@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "5c657adb505559e2d158",
   "position": {
-    "x": 0,
-    "y": 0,
+    "x": 299.77081741787623,
+    "y": 13.475935828877006,
     "z": 0,
-    "height": 41.557046979865767,
-    "width": 41.7986577181208,
+    "height": 55.828877005347593,
+    "width": 46.753246753246756,
     "tabOrder": 0
   },
   "visual": {
@@ -20,7 +20,7 @@
                 "name": {
                   "expr": {
                     "Literal": {
-                      "Value": "'Captura de tela 2026-12-09 164404.png'"
+                      "Value": "'Captura de tela 2026-12-10 154357.png'"
                     }
                   }
                 },
@@ -29,7 +29,7 @@
                     "ResourcePackageItem": {
                       "PackageName": "RegisteredResources",
                       "PackageType": 1,
-                      "ItemName": "Captura_de_tela_2026-12-09_1644891888350663406.png"
+                      "ItemName": "Captura_de_tela_2026-12-10_154569142512456583.png"
                     }
                   }
                 },
@@ -61,6 +61,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "parentGroupName": "936cae00deab50db9487"
+  }
 }

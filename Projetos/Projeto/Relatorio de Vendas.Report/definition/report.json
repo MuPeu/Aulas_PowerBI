@@ -48,6 +48,10 @@
       }
     ]
   },
+  "publicCustomVisuals": [
+    "Aquarium1442671919391",
+    "ScrollingTextVisual1448795304508"
+  ],
   "resourcePackages": [
     {
       "name": "SharedResources",
@@ -80,6 +84,31 @@
           "type": "Image"
         },
         {
+          "name": "Captura_de_tela_2026-12-10_1448519437274444069.png",
+          "path": "Captura_de_tela_2026-12-10_1448519437274444069.png",
+          "type": "Image"
+        },
+        {
+          "name": "Captura_de_tela_2026-12-10_154569142512456583.png",
+          "path": "Captura_de_tela_2026-12-10_154569142512456583.png",
+          "type": "Image"
+        },
+        {
+          "name": "cell-phone22335587989480477.png",
+          "path": "cell-phone22335587989480477.png",
+          "type": "Image"
+        },
+        {
+          "name": "cell-phone7966495878450006.png",
+          "path": "cell-phone7966495878450006.png",
+          "type": "Image"
+        },
+        {
+          "name": "chart-bar-arrow654575620254778.png",
+          "path": "chart-bar-arrow654575620254778.png",
+          "type": "Image"
+        },
+        {
           "name": "chart-bar-arrow9993422964303612.png",
           "path": "chart-bar-arrow9993422964303612.png",
           "type": "Image"
@@ -102,6 +131,16 @@
         {
           "name": "map-city21449523005970839.png",
           "path": "map-city21449523005970839.png",
+          "type": "Image"
+        },
+        {
+          "name": "map-city732078440897197.png",
+          "path": "map-city732078440897197.png",
+          "type": "Image"
+        },
+        {
+          "name": "mobile_dashboard_ano_vs_ano.png",
+          "path": "mobile_dashboard_ano_vs_ano.png",
           "type": "Image"
         },
         {
@@ -143,7 +182,6 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true,
-    "filterPaneHiddenInEditMode": true,
     "useDefaultAggregateDisplayName": true,
     "queryLimitOption": "None",
     "customMemoryLimit": "1048576",

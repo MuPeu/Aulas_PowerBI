@@ -3,7 +3,7 @@
   "name": "5352f3055a2e7fe51531",
   "displayName": "Mobile (Relatório Geral)",
   "displayOption": "FitToWidth",
-  "height": 1960,
+  "height": 2300,
   "width": 360,
   "objects": {
     "background": [
@@ -74,5 +74,6 @@
         }
       }
     ]
-  }
+  },
+  "visibility": "HiddenInViewMode"
 }
